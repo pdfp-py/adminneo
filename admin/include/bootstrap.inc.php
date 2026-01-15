@@ -109,6 +109,7 @@ include __DIR__ . "/../drivers/mysql.inc.php";
 include __DIR__ . "/../drivers/pgsql.inc.php";
 include __DIR__ . "/../drivers/mssql.inc.php";
 include __DIR__ . "/../drivers/sqlite.inc.php";
+include __DIR__ . "/../drivers/firebird.inc.php";
 
 include __DIR__ . "/../drivers/oracle.inc.php";
 include __DIR__ . "/../drivers/mongo.inc.php";
